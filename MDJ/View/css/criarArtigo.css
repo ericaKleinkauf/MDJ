@@ -1,0 +1,42 @@
+form {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+form .form-label {
+  font-weight: bold;
+}
+
+textarea {
+  resize: none;
+}
+
+#previsaoVisualizacao {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+#botaoCriaArtigo{
+  color: black;
+  width: 30%;
+  margin-top: 2%;
+  background-color: rgb(211, 211, 211);
+}
+  
+#tituloPreview {
+  color: #333;
+}
+
+#conteudoPreview {
+  color: #555;
+}
+
+html::after {
+  content: "";
+  display: block;
+  height: 150px;
+}

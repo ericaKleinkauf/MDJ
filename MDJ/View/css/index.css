@@ -1,0 +1,158 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  display: flex;
+  height: 100%;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+}
+
+.tudo {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 95%;
+  align-items: center;
+}
+
+.login,
+.cadastro {
+  width: 500px;
+  height: 450px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.login {
+  background-color: #6b4c9a;
+}
+
+.cadastro {
+  background-color: #f5f5f5;
+}
+
+.infos {
+  background-color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  border-radius: 5px;
+  text-align: center;
+  padding: 20px;
+}
+
+
+.inputsInfos,
+#entrarConta,
+#criarConta {
+  margin: 0.5% auto;
+  font-size: auto;
+  width: 400px;
+  margin-top: 3%;
+  border-radius: 5px;
+  border: none;
+  padding: 5px;
+}
+
+#esquecisenha {
+  color: rgb(0, 0, 0);
+}
+
+#esquecisenha:hover {
+  color: rgb(174, 6, 6);
+}
+
+
+#botaoConfirmar {
+  width: 80%;
+  margin-top: 4px;
+  color: black;
+}
+
+#botaoConfirmar:hover {
+  color: white
+}
+
+
+#divConfirmar {
+  display: flex;
+  justify-content: center;
+}
+
+#tituloLogin {
+  color: white;
+}
+
+#tituloCadastro {
+  color: black;
+}
+
+@media screen and (max-width: 500px) {
+  .container {
+    flex-direction: column;
+    padding-top: 20px;
+    gap: 0;
+  }
+
+  .tudo {
+    flex-direction: column;
+  }
+
+  .login,
+  .cadastro {
+    margin-bottom: 20px;
+    width: 300px;
+  }
+
+  .cadastro {
+    height: 350px;
+  }
+
+  .inputsInfos,
+  #entrarConta,
+  #criarConta {
+    width: 100%;
+  }
+
+  html::after {
+    height: 50px;
+  }
+}
+
+@media screen and (min-width: 767px) and (max-width: 1025px) {
+  .tudo {
+    flex-direction: column;
+    justify-content: flex-start;
+  }
+
+  .login,
+  .cadastro {
+    margin-bottom: 20px;
+    width: 700px;
+  }
+
+  .inputsInfos,
+  #entrarConta,
+  #criarConta {
+    width: 600px;
+  }
+}
+
+@media screen and (min-width: 539px) and (max-width: 600px) and (max-height: 720px) {
+  .tudo {
+    flex-direction: column;
+
+  }
+}
